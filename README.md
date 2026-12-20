@@ -89,6 +89,16 @@ Hela middagen har barntema. Förrätten är gjord à la Sempermetoden, alltså a
 3. Rör ihop purén, sockret, äggulorna och rivet skal och saft från citronerna i en kastrull. Värm på låg värme under ständig omrörning i 8–10 minuter tills det tjocknar. Det får inte koka.
 4. Dra av från värmen och rör ner smöret i bitar. Kyl minst 2 timmar, gärna över natten.
 
+*Alternativ: färdig aprikospuré*
+
+Byt de torkade och konserverade aprikoserna mot ca 700 g färdig aprikospuré, till exempel 6 barnmatsburkar à 125 g. Välj en som är 100 % aprikos, eller mest aprikos, annars blir curden mildare. De tomma burkarna kan diskas och användas till serveringen.
+
+1. Hoppa över steg 1–2 och börja curden direkt med purén.
+2. Är purén lös: sjud den i 5–10 minuter så att den tjocknar innan äggulorna går i.
+3. Behåll citronen för syrans skull, men smaka innan allt socker går i. Det kan behövas mindre än 200 g.
+
+Curden tar då ca 20 minuter i stället för 45.
+
 *Maräng, om ni bakar själva*
 
 1. Vispa de 6 äggvitorna till skum. Tillsätt sockret lite i taget och vispa till en stel, blank maräng.
@@ -207,6 +217,8 @@ Mängderna är beräknade för 15 personer.
 - [ ] 6 ägg (gulorna till curden)
 - [ ] 200 g socker
 - [ ] 150 g smör
+
+Alternativ till aprikoserna: ca 700 g färdig aprikospuré, till exempel 6 barnmatsburkar à 125 g.
 
 **Maräng och kaksmulor**
 
