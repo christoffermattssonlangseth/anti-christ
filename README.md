@@ -239,3 +239,71 @@ Alternativ till aprikoserna: ca 700 g färdig aprikospuré, till exempel 6 barnm
 ### Basvaror att kolla hemma
 
 - [ ] Salt och svartpeppar
+
+### Allt samlat
+
+Hela inköpslistan för alla rätter, sorterad efter var i butiken varorna finns. Mängderna är summerade.
+
+**Frukt och grönt**
+
+- [ ] 2 rotselleri (ca 2 kg)
+- [ ] 1 stor kålrot (ca 1,5 kg)
+- [ ] 2 kålrabbi
+- [ ] 1 rättika
+- [ ] 5 stora gula lökar
+- [ ] 5 morötter
+- [ ] 1 selleri (ca 6 stjälkar)
+- [ ] 1 vitlök
+- [ ] 3,5 kg mjölig potatis
+- [ ] 2 citroner
+- [ ] 2 askar krasse
+- [ ] Bladpersilja
+- [ ] Färsk rosmarin och timjan
+
+**Kött och fisk**
+
+- [ ] 7 kg oxsvans i bitar (beställ hos slaktare)
+- [ ] 15 pilgrimsmusslor (valfritt)
+
+**Mejeri och ägg**
+
+- [ ] Ca 900 g smör
+- [ ] 8 dl mjölk eller grädde
+- [ ] 5 dl vispgrädde (valfritt)
+- [ ] 6 ägg
+- [ ] 300 g parmesan
+
+**Frys**
+
+- [ ] 300 g havtorn
+- [ ] 300 g lingon
+
+**Skafferi**
+
+- [ ] 500 g torkade aprikoser och 2 burkar aprikoshalvor, eller ca 700 g färdig aprikospuré
+- [ ] 2 l oxbuljong (eller fond)
+- [ ] 1 tub tomatpuré (valfritt)
+- [ ] Ca 1 kg socker (mindre om ni köper färdiga maränger)
+- [ ] 2 dl ättika (12 %)
+- [ ] Honung
+- [ ] Neutral olja och olivolja
+- [ ] Vetemjöl
+- [ ] 150 g hasselnötter
+- [ ] Lagerblad och hel svartpeppar
+- [ ] Kanelstänger, kryddnejlikor eller stjärnanis (valfritt)
+- [ ] Flingsalt
+
+**Bröd och fika**
+
+- [ ] 300 g färdiga maränger (om ni inte bakar egna)
+- [ ] 1 sockerkaka, eller 400 g savoiardi eller digestive
+- [ ] 2–3 påsar majskrokar
+
+**Dryck**
+
+- [ ] 2 flaskor torrt rött vin, till ragun
+
+**Övrigt**
+
+- [ ] Barnmatsburkar i glas, 15–45 stycken
+- [ ] Små skedar, gärna bebisskedar
