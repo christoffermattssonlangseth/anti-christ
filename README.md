@@ -119,7 +119,7 @@ Curden tar då ca 20 minuter i stället för 45.
 
 ## Tidsplan
 
-Tiderna utgår från middag kl. 19.00. Beställ oxsvansen hos slaktaren några dagar innan.
+Tiderna utgår från middag kl. 17.30. Beställ oxsvansen hos slaktaren några dagar innan.
 
 ### Dagen innan
 
@@ -136,13 +136,13 @@ Tiderna utgår från middag kl. 19.00. Beställ oxsvansen hos slaktaren några d
 
 ### Middagsdagen
 
-- [ ] **14.00** Lyft av fettet från såsen, koka ner den och rör ner köttet. Ragun kan sedan stå på låg värme.
-- [ ] **16.00** Skala potatisen.
-- [ ] **17.00** Smörstek kålroten. Den värms före servering.
-- [ ] **17.30** Koka potatisen och gör purén. Håll den varm under lock.
-- [ ] **18.00** Smula kakan, krossa marängerna, vispa grädden och klipp krassen.
-- [ ] **18.30** Värm burkarna i ugnen på ca 80 °C. Värm rotsellerikrämen och ragun.
-- [ ] **19.00** Förrätt: stek pilgrimsmusslorna sist, ca 1 minut per sida, och lägg upp.
+- [ ] **12.30** Lyft av fettet från såsen, koka ner den och rör ner köttet. Ragun kan sedan stå på låg värme.
+- [ ] **14.30** Skala potatisen.
+- [ ] **15.30** Smörstek kålroten. Den värms före servering.
+- [ ] **16.00** Koka potatisen och gör purén. Håll den varm under lock.
+- [ ] **16.30** Smula kakan, krossa marängerna, vispa grädden och klipp krassen.
+- [ ] **17.00** Värm burkarna i ugnen på ca 80 °C. Värm rotsellerikrämen och ragun.
+- [ ] **17.30** Förrätt: stek pilgrimsmusslorna sist, ca 1 minut per sida, och lägg upp.
 - [ ] **Varmrätt** Fyll den varma potatispurén i burkar och lägg upp ragun med parmesan och persilja.
 - [ ] **Efterrätt** Mosa ihop curd, kaksmulor och maräng i burkarna precis före servering, och toppa med majskrokar.
 
