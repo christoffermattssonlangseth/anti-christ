@@ -4,6 +4,8 @@
 
 Hela middagen har barntema. Förrätten är gjord à la Sempermetoden, alltså allt det bittra och sura man tvingar i bebisar för att de ska bli grönsaksälskare. Maten läggs upp på tallrik och alla puréer serveras i barnmatsburkar.
 
+Inbjudan och meny: [Middag à la Semper – inbjudan och meny](https://claude.ai/artifact/VkEsrtsF7puAsSTeP9RC5u)
+
 ## Förrätt
 
 - **Bas:** slät rotsellerikräm, typ steg 1-burk fast med alldeles för mycket smör. Kan också serveras i en burk i stället för som botten på tallriken, så blir det konsekvent.
